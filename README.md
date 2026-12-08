@@ -1,6 +1,6 @@
 # Olá, eu sou o Takashi Ichikihara 👋
 
-**Desenvolvedor focado em React**, com 10 anos de experiência em agências: direção de arte, front-end, performance e conteúdo.
+**Desenvolvedor focado em React**, com 10 anos de experiência em agências: direção de arte, front-end e back-end, performance e conteúdo.
 
 Entendo o código e também o negócio: construo interfaces pensando em quem usa e no resultado que precisam gerar.
 
@@ -8,8 +8,8 @@ Entendo o código e também o negócio: construo interfaces pensando em quem usa
 
 ## 🛠️ Tecnologias
 
-- **Front-end:** React, TypeScript, JavaScript, HTML, Wordpress.
-- **Back-end e dados:** Supabase, MySQL, Python
+- **Front-end:** React, TypeScript, JavaScript, HTML, Astro
+- **Back-end e dados:** Supabase, Python
 - **Automação:** n8n, bots para Telegram e WhatsApp
 - **Marketing técnico:** GTM, GA4, UTM, Meta Ads, Google Ads
 
@@ -17,7 +17,9 @@ Entendo o código e também o negócio: construo interfaces pensando em quem usa
 
 | Projeto | O que faz | Tecnologia |
 |---|---|---|
-| [melhoresprecos-take](https://github.com/taka-ichikihara/melhoresprecos-take) | Monitora preços de eletrônicos em várias lojas e avisa no Telegram e WhatsApp quando caem | Python |
+| PulseReader | Leitor de RSS com pastas, busca, rolagem infinita e importação OPML | Next.js, React, TypeScript, PostgreSQL |
+| Diário de Cinema | Notas de filmes e séries com vitrine, dashboard e painel de admin | JavaScript, Netlify, API do GitHub |
+| Melhores Preços do Take | Monitora preços de eletrônicos em várias lojas e avisa no Telegram e WhatsApp quando caem | Python |
 
 ## 📫 Contato
 
