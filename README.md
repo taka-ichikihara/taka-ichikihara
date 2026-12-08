@@ -1,6 +1,6 @@
 # Olá, eu sou o Takashi Ichikihara 👋
 
-**Desenvolvedor focado em React**, com 17 anos de experiência em agências: direção de arte, front-end, performance e conteúdo.
+**Desenvolvedor focado em React**, com 10 anos de experiência em agências: direção de arte, front-end, performance e conteúdo.
 
 Entendo o código e também o negócio: construo interfaces pensando em quem usa e no resultado que precisam gerar.
 
@@ -8,8 +8,8 @@ Entendo o código e também o negócio: construo interfaces pensando em quem usa
 
 ## 🛠️ Tecnologias
 
-- **Front-end:** React, TypeScript, JavaScript, HTML, Astro
-- **Back-end e dados:** Supabase, Python
+- **Front-end:** React, TypeScript, JavaScript, HTML, Wordpress.
+- **Back-end e dados:** Supabase, MySQL, Python
 - **Automação:** n8n, bots para Telegram e WhatsApp
 - **Marketing técnico:** GTM, GA4, UTM, Meta Ads, Google Ads
 
