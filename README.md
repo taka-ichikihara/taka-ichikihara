@@ -1,16 +1,25 @@
-## Hi there 👋
+# Olá, eu sou o Takashi Ichikihara 👋
 
-<!--
-**taka-ichikihara/taka-ichikihara** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor focado em React**, com 17 anos de experiência em agências: direção de arte, front-end, performance e conteúdo.
 
-Here are some ideas to get you started:
+Entendo o código e também o negócio: construo interfaces pensando em quem usa e no resultado que precisam gerar.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Jandira/SP · Aberto a oportunidades como dev
+
+## 🛠️ Tecnologias
+
+- **Front-end:** React, TypeScript, JavaScript, HTML, Astro
+- **Back-end e dados:** Supabase, Python
+- **Automação:** n8n, bots para Telegram e WhatsApp
+- **Marketing técnico:** GTM, GA4, UTM, Meta Ads, Google Ads
+
+## 🚀 Projetos em destaque
+
+| Projeto | O que faz | Tecnologia |
+|---|---|---|
+| [melhoresprecos-take](https://github.com/taka-ichikihara/melhoresprecos-take) | Monitora preços de eletrônicos em várias lojas e avisa no Telegram e WhatsApp quando caem | Python |
+
+## 📫 Contato
+
+- [LinkedIn](https://linkedin.com/in/takashi-ichikihara)
+- [E-mail](mailto:taka.ichikihara@gmail.com)
